@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated": "2026-12-02",
+  "updated": "2026-12-03",
   "utilities": [
     {
       "id": "meco",
@@ -10,24 +10,151 @@
       "asOf": "2026-11",
       "source": "Estimated from a residential customer bill (261 kWh, total ₱4,089.70)",
       "fixedPerMonth": [
-        { "name": "Metering retail customer charge", "amount": 5.0 }
+        {
+          "name": "Metering retail customer charge",
+          "amount": 5
+        }
       ],
       "perKwh": [
-        { "group": "Generation & Transmission", "name": "Generation charge", "rate": 9.5935 },
-        { "group": "Generation & Transmission", "name": "Transmission charge", "rate": 0.4526 },
-        { "group": "Generation & Transmission", "name": "Ancillary service charge", "rate": 0.8734 },
-        { "group": "Distribution", "name": "Distribution charge", "rate": 0.8293 },
-        { "group": "Distribution", "name": "Supply charge", "rate": 0.2742 },
-        { "group": "Distribution", "name": "Metering system charge", "rate": 0.3042 },
-        { "group": "Taxes & Others", "name": "System loss charge", "rate": 1.1117 },
-        { "group": "Taxes & Others", "name": "VAT (generation/transmission)", "rate": 1.297 },
-        { "group": "Taxes & Others", "name": "VAT (distribution)", "rate": 0.1712 },
-        { "group": "Taxes & Others", "name": "Local franchise tax", "rate": 0.0121 },
-        { "group": "Taxes & Others", "name": "Missionary electrification", "rate": 0.3397 },
-        { "group": "Taxes & Others", "name": "FIT-All (renewable)", "rate": 0.3359 },
-        { "group": "Taxes & Others", "name": "NPC stranded debt", "rate": 0.0428 },
-        { "group": "Taxes & Others", "name": "Lifeline subsidy", "rate": 0.01 },
-        { "group": "Taxes & Others", "name": "Environmental charge", "rate": 0.0025 }
+        {
+          "group": "Generation & Transmission",
+          "name": "Generation charge",
+          "rate": 9.5935
+        },
+        {
+          "group": "Generation & Transmission",
+          "name": "Transmission charge",
+          "rate": 0.4526
+        },
+        {
+          "group": "Generation & Transmission",
+          "name": "Ancillary service charge",
+          "rate": 0.8734
+        },
+        {
+          "group": "Distribution",
+          "name": "Distribution charge",
+          "rate": 0.8293
+        },
+        {
+          "group": "Distribution",
+          "name": "Supply charge",
+          "rate": 0.2742
+        },
+        {
+          "group": "Distribution",
+          "name": "Metering system charge",
+          "rate": 0.3042
+        },
+        {
+          "group": "Taxes & Others",
+          "name": "System loss charge",
+          "rate": 1.1117
+        },
+        {
+          "group": "Taxes & Others",
+          "name": "VAT (generation/transmission)",
+          "rate": 1.297
+        },
+        {
+          "group": "Taxes & Others",
+          "name": "VAT (distribution)",
+          "rate": 0.1712
+        },
+        {
+          "group": "Taxes & Others",
+          "name": "Local franchise tax",
+          "rate": 0.0121
+        },
+        {
+          "group": "Taxes & Others",
+          "name": "Missionary electrification",
+          "rate": 0.3397
+        },
+        {
+          "group": "Taxes & Others",
+          "name": "FIT-All (renewable)",
+          "rate": 0.3359
+        },
+        {
+          "group": "Taxes & Others",
+          "name": "NPC stranded debt",
+          "rate": 0.0428
+        },
+        {
+          "group": "Taxes & Others",
+          "name": "Lifeline subsidy",
+          "rate": 0.01
+        },
+        {
+          "group": "Taxes & Others",
+          "name": "Environmental charge",
+          "rate": 0.0025
+        }
+      ]
+    },
+    {
+      "id": "meralco",
+      "name": "Meralco",
+      "fullName": "Manila Electric Company",
+      "area": "Metro Manila & nearby provinces",
+      "asOf": "2026-11",
+      "source": "Meralco announcement (typical household), Nov 2026",
+      "fixedPerMonth": [],
+      "perKwh": [
+        {
+          "group": "Total",
+          "name": "Residential rate (all charges)",
+          "rate": 15.551
+        }
+      ]
+    },
+    {
+      "id": "davaolight",
+      "name": "Davao Light",
+      "fullName": "Davao Light & Power Co.",
+      "area": "Davao City & nearby",
+      "asOf": "2026-10",
+      "source": "Davao Light announcement, Oct 11–Nov 10 2026 billing",
+      "fixedPerMonth": [],
+      "perKwh": [
+        {
+          "group": "Total",
+          "name": "Residential rate (all charges)",
+          "rate": 13.33
+        }
+      ]
+    },
+    {
+      "id": "morepower",
+      "name": "MORE Power",
+      "fullName": "MORE Electric and Power Corp.",
+      "area": "Iloilo City",
+      "asOf": "2026-11",
+      "source": "MORE Power rate advisory, Nov 2026",
+      "fixedPerMonth": [],
+      "perKwh": [
+        {
+          "group": "Total",
+          "name": "Residential rate (all charges)",
+          "rate": 15.68
+        }
+      ]
+    },
+    {
+      "id": "beneco",
+      "name": "BENECO",
+      "fullName": "Benguet Electric Cooperative",
+      "area": "Baguio City & Benguet",
+      "asOf": "2026-11",
+      "source": "BENECO rates page, Nov 2026",
+      "fixedPerMonth": [],
+      "perKwh": [
+        {
+          "group": "Total",
+          "name": "Residential rate (all charges)",
+          "rate": 12.17
+        }
       ]
     }
   ]
