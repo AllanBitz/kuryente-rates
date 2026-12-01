@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated": "2026-12-03",
+  "updated": "2026-12-04",
   "utilities": [
     {
       "id": "meco",
@@ -154,6 +154,38 @@
           "group": "Total",
           "name": "Residential rate (all charges)",
           "rate": 12.17
+        }
+      ]
+    },
+    {
+      "id": "veco",
+      "name": "Visayan Electric",
+      "fullName": "Visayan Electric",
+      "area": "Cebu City, Mandaue, Talisay & nearby",
+      "asOf": "2026-11",
+      "source": "Nov 2026 average rate as reported by GoSolar PH; not yet confirmed by Visayan Electric",
+      "fixedPerMonth": [],
+      "perKwh": [
+        {
+          "group": "Total",
+          "name": "Residential rate (all charges)",
+          "rate": 15.69
+        }
+      ]
+    },
+    {
+      "id": "cepalco",
+      "name": "CEPALCO",
+      "fullName": "Cagayan Electric Power & Light Co.",
+      "area": "Cagayan de Oro & nearby",
+      "asOf": "2026-11",
+      "source": "CEPALCO Facebook rate update, Nov 2026",
+      "fixedPerMonth": [],
+      "perKwh": [
+        {
+          "group": "Total",
+          "name": "Residential rate (all charges)",
+          "rate": 14.86
         }
       ]
     }
