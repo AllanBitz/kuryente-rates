@@ -15,12 +15,19 @@ entry once you find a sourced rate (use the `id` below, and the city/area as `ar
 | id | Utility | Area (`area`) | Where it posts rates |
 |----|---------|---------------|----------------------|
 | meco | Mactan Electric Company | Lapu-Lapu City & Cordova, Cebu | mecomactan.com (PDF postings, e.g. "Breakdown" of generation charge), MECO Facebook page, Cebu news (SunStar Cebu, The Freeman / Philstar) |
+| cebeco1 | Cebu I Electric Cooperative (CEBECO I) | Southern Cebu | CEBECO I Facebook page / website, Cebu news (SunStar Cebu, The Freeman) |
+| cebeco2 | Cebu II Electric Cooperative (CEBECO II) | Northern Cebu | CEBECO II Facebook page / website, Cebu news |
+| cebeco3 | Cebu III Electric Cooperative (CEBECO III) | Western Cebu (Toledo & nearby) | CEBECO III Facebook page / website, Cebu news |
 | meralco | Manila Electric Company | Metro Manila & nearby provinces | meralco.com news/advisories (monthly rate announcement, usually ~2nd week); widely reported by national news |
 | veco | Visayan Electric | Cebu City, Mandaue, Talisay & nearby | visayanelectric.com/post, SunStar Cebu, The Freeman / Philstar (monthly "residential rate" articles) |
 | davaolight | Davao Light & Power Co. | Davao City & nearby | davaolight.com advisories, Davao Light Facebook page, SunStar Davao / Mindanao Times |
 | cepalco | Cagayan Electric Power & Light Co. | Cagayan de Oro & nearby | CEPALCO website and Facebook page, Mindanao news (SunStar CDO, BusinessWorld) |
 | morepower | MORE Electric and Power Corp. (MORE Power) | Iloilo City | MORE Power website / Facebook page, Panay News, Daily Guardian |
 | beneco | Benguet Electric Cooperative | Baguio City & Benguet | BENECO website / Facebook page, Baguio news (SunStar Baguio, Herald Express) |
+
+CEBECO I, II and III are separate cooperatives with different rates: keep them as three entries and
+check that each source is for the right one (in the app, `name` is "CEBECO I", "CEBECO II", "CEBECO III").
+If a cooperative's area in the table looks wrong, use the area the cooperative itself states.
 
 Use the **regular residential** rate. For Meralco, use the overall rate for a typical household
 (the figure in its monthly announcement), not a single bracket.
