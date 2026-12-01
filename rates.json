@@ -1,0 +1,34 @@
+{
+  "version": 1,
+  "updated": "2026-12-02",
+  "utilities": [
+    {
+      "id": "meco",
+      "name": "MECO",
+      "fullName": "Mactan Electric Company",
+      "area": "Lapu-Lapu City & Cordova, Cebu",
+      "asOf": "2026-11",
+      "source": "Estimated from a residential customer bill (261 kWh, total ₱4,089.70)",
+      "fixedPerMonth": [
+        { "name": "Metering retail customer charge", "amount": 5.0 }
+      ],
+      "perKwh": [
+        { "group": "Generation & Transmission", "name": "Generation charge", "rate": 9.5935 },
+        { "group": "Generation & Transmission", "name": "Transmission charge", "rate": 0.4526 },
+        { "group": "Generation & Transmission", "name": "Ancillary service charge", "rate": 0.8734 },
+        { "group": "Distribution", "name": "Distribution charge", "rate": 0.8293 },
+        { "group": "Distribution", "name": "Supply charge", "rate": 0.2742 },
+        { "group": "Distribution", "name": "Metering system charge", "rate": 0.3042 },
+        { "group": "Taxes & Others", "name": "System loss charge", "rate": 1.1117 },
+        { "group": "Taxes & Others", "name": "VAT (generation/transmission)", "rate": 1.297 },
+        { "group": "Taxes & Others", "name": "VAT (distribution)", "rate": 0.1712 },
+        { "group": "Taxes & Others", "name": "Local franchise tax", "rate": 0.0121 },
+        { "group": "Taxes & Others", "name": "Missionary electrification", "rate": 0.3397 },
+        { "group": "Taxes & Others", "name": "FIT-All (renewable)", "rate": 0.3359 },
+        { "group": "Taxes & Others", "name": "NPC stranded debt", "rate": 0.0428 },
+        { "group": "Taxes & Others", "name": "Lifeline subsidy", "rate": 0.01 },
+        { "group": "Taxes & Others", "name": "Environmental charge", "rate": 0.0025 }
+      ]
+    }
+  ]
+}
