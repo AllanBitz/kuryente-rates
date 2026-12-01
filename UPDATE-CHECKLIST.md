@@ -9,16 +9,21 @@ the changes with sources. **Never publish (commit/push) without the owner's yes 
 
 ## Utilities and where to look
 
-| id | Utility | Where it posts rates |
-|----|---------|----------------------|
-| meco | Mactan Electric Company (Lapu-Lapu & Cordova) | mecomactan.com (PDF postings, e.g. "Breakdown" of generation charge), MECO Facebook page, Cebu news (SunStar Cebu, The Freeman / Philstar) |
+Check every utility in this table. If one is in the table but not yet in `rates.json`, add it as a new
+entry once you find a sourced rate (use the `id` below, and the city/area as `area`).
 
-Utilities to add when the owner asks (not in the app yet):
+| id | Utility | Area (`area`) | Where it posts rates |
+|----|---------|---------------|----------------------|
+| meco | Mactan Electric Company | Lapu-Lapu City & Cordova, Cebu | mecomactan.com (PDF postings, e.g. "Breakdown" of generation charge), MECO Facebook page, Cebu news (SunStar Cebu, The Freeman / Philstar) |
+| meralco | Manila Electric Company | Metro Manila & nearby provinces | meralco.com news/advisories (monthly rate announcement, usually ~2nd week); widely reported by national news |
+| veco | Visayan Electric | Cebu City, Mandaue, Talisay & nearby | visayanelectric.com/post, SunStar Cebu, The Freeman / Philstar (monthly "residential rate" articles) |
+| davaolight | Davao Light & Power Co. | Davao City & nearby | davaolight.com advisories, Davao Light Facebook page, SunStar Davao / Mindanao Times |
+| cepalco | Cagayan Electric Power & Light Co. | Cagayan de Oro & nearby | CEPALCO website and Facebook page, Mindanao news (SunStar CDO, BusinessWorld) |
+| morepower | MORE Electric and Power Corp. (MORE Power) | Iloilo City | MORE Power website / Facebook page, Panay News, Daily Guardian |
+| beneco | Benguet Electric Cooperative | Baguio City & Benguet | BENECO website / Facebook page, Baguio news (SunStar Baguio, Herald Express) |
 
-| id | Utility | Where it posts rates |
-|----|---------|----------------------|
-| veco | Visayan Electric (Cebu City, Mandaue, Talisay, …) | visayanelectric.com/post, SunStar Cebu, The Freeman / Philstar (monthly "residential rate" articles) |
-| cepalco | Cagayan Electric Power & Light (Cagayan de Oro) | official website and Facebook page, Mindanao news |
+Use the **regular residential** rate. For Meralco, use the overall rate for a typical household
+(the figure in its monthly announcement), not a single bracket.
 
 ## Steps
 
@@ -38,7 +43,7 @@ Utilities to add when the owner asks (not in the app yet):
 5. Run `node check-rates.mjs rates.json <scratch copy>` and fix any ✗ problems.
 6. Report to the owner, short and in plain words: each utility's old → new rate, the month, the source
    link, and anything you couldn't find. Ask: "Publish these rates?"
-7. Only after the owner says yes:
+7. Only after the owner says yes (if `git` isn't recognized, use `& "C:\Program Files\Git\cmd\git.exe"`):
    - `git add rates.json; git commit -m "Rates for <month>"; git push`
    - Copy `rates.json` to `..\kuryente-calc\src\data\rates.json` so the next app release ships with
      them too.
